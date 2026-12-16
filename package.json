@@ -1,0 +1,12 @@
+{
+  "name": "loja-api",
+  "version": "1.0.0",
+  "private": true,
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node api/index.js"
+  },
+  "dependencies": {
+    "json-server": "0.17.4"
+  }
+}
